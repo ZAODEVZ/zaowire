@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-29",
+ "collected": "2026-12-02",
  "researchSource": "cached",
  "repos": {
   "vectorize-io/hindsight": {
@@ -18073,6 +18073,24 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
+  "zaodevz/zao-university": {
+   "full": "ZAODEVZ/zao-university",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
+  "zaodevz/snapback-hat": {
+   "full": "ZAODEVZ/snapback-hat",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
+  "zaodevz/spaces-kit": {
+   "full": "ZAODEVZ/spaces-kit",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
   "zaodevz/zaowire": {
    "full": "ZAODEVZ/zaowire",
    "docs": [],
@@ -18193,14 +18211,50 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
-  "bettercallzaal/resumev1": {
-   "full": "bettercallzaal/RESUMEV1",
+  "bettercallzaal/new-wave-order": {
+   "full": "bettercallzaal/new-wave-order",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/zaoonparagraph": {
+   "full": "bettercallzaal/zaoonparagraph",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
   },
   "bettercallzaal/zao-repos": {
    "full": "bettercallzaal/zao-repos",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/bettercallzaal": {
+   "full": "bettercallzaal/bettercallzaal",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/zaaltimelinev1.1": {
+   "full": "bettercallzaal/zaaltimelinev1.1",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/bcz-journal": {
+   "full": "bettercallzaal/bcz-journal",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/resumev1": {
+   "full": "bettercallzaal/RESUMEV1",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/wavewarz-stream": {
+   "full": "bettercallzaal/wavewarz-stream",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18235,12 +18289,6 @@
    "estate": "bettercallzaal",
    "inbox": []
   },
-  "bettercallzaal/zaoonparagraph": {
-   "full": "bettercallzaal/zaoonparagraph",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
   "bettercallzaal/zaal-eth": {
    "full": "bettercallzaal/zaal-eth",
    "docs": [],
@@ -18261,12 +18309,6 @@
   },
   "bettercallzaal/b-zbuild2": {
    "full": "bettercallzaal/B-ZBUILD2",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/bettercallzaal": {
-   "full": "bettercallzaal/bettercallzaal",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18391,12 +18433,6 @@
    "estate": "bettercallzaal",
    "inbox": []
   },
-  "bettercallzaal/zaaltimelinev1.1": {
-   "full": "bettercallzaal/zaaltimelinev1.1",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
   "bettercallzaal/wwbase": {
    "full": "bettercallzaal/wwbase",
    "docs": [],
@@ -18405,12 +18441,6 @@
   },
   "bettercallzaal/wavewarzapp": {
    "full": "bettercallzaal/wavewarzapp",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/wavewarz-overlay": {
-   "full": "bettercallzaal/wavewarz-overlay",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18501,12 +18531,6 @@
   },
   "bettercallzaal/zao-stock": {
    "full": "bettercallzaal/zao-stock",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/bcz-journal": {
-   "full": "bettercallzaal/bcz-journal",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
