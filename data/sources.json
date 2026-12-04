@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-02",
+ "collected": "2026-12-04",
  "researchSource": "cached",
  "repos": {
   "vectorize-io/hindsight": {
@@ -18067,6 +18067,18 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
+  "zaodevz/snapback-hat": {
+   "full": "ZAODEVZ/snapback-hat",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
+  "zaodevz/zaowire": {
+   "full": "ZAODEVZ/zaowire",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
   "zaodevz/zaofractal": {
    "full": "ZAODEVZ/ZAOfractal",
    "docs": [],
@@ -18079,20 +18091,8 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
-  "zaodevz/snapback-hat": {
-   "full": "ZAODEVZ/snapback-hat",
-   "docs": [],
-   "estate": "ZAODEVZ",
-   "inbox": []
-  },
   "zaodevz/spaces-kit": {
    "full": "ZAODEVZ/spaces-kit",
-   "docs": [],
-   "estate": "ZAODEVZ",
-   "inbox": []
-  },
-  "zaodevz/zaowire": {
-   "full": "ZAODEVZ/zaowire",
    "docs": [],
    "estate": "ZAODEVZ",
    "inbox": []
@@ -18211,6 +18211,24 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
+  "bettercallzaal/zao-repos": {
+   "full": "bettercallzaal/zao-repos",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/quidli-lab": {
+   "full": "bettercallzaal/quidli-lab",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/zaaltimelinev1": {
+   "full": "bettercallzaal/zaaltimelinev1",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
   "bettercallzaal/new-wave-order": {
    "full": "bettercallzaal/new-wave-order",
    "docs": [],
@@ -18219,12 +18237,6 @@
   },
   "bettercallzaal/zaoonparagraph": {
    "full": "bettercallzaal/zaoonparagraph",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/zao-repos": {
-   "full": "bettercallzaal/zao-repos",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18267,12 +18279,6 @@
   },
   "bettercallzaal/zoostr": {
    "full": "bettercallzaal/zoostr",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/zaaltimelinev1": {
-   "full": "bettercallzaal/zaaltimelinev1",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
