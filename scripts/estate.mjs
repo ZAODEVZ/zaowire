@@ -67,7 +67,9 @@ async function main() {
   for (const owner of config.estateOwners) {
     // The token's own account lists its private repos through /user/repos; an org through
     // /orgs/<name>/repos; anyone else's account shows public repos only.
-    const me = (await gh("/user"))?.login;
+    // In GitHub Actions the default token is not a user, so /user is refused; then only public
+    // repos are listed (set ZAOWIRE_TOKEN, a personal token, to count private ones too).
+    const me = await gh("/user").then((u) => u?.login, () => null);
     let list;
     if (me && me.toLowerCase() === owner.toLowerCase()) list = await ghPaged(`/user/repos?affiliation=owner&sort=pushed`);
     else list = (await gh(`/orgs/${owner}`)) ? await ghPaged(`/orgs/${owner}/repos?type=all&sort=pushed`) : await ghPaged(`/users/${owner}/repos?type=owner&sort=pushed`);

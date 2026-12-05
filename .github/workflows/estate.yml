@@ -1,0 +1,41 @@
+name: estate
+
+# Estate Health across every repo, weekly (research doc 2770). Propose-only: it scores and
+# records, never changes another repo. Writes data/estate-latest.json and appends the trend to
+# data/estate-history.jsonl.
+on:
+  schedule:
+    - cron: "41 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estate
+  cancel-in-progress: false
+
+jobs:
+  estate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test
+        run: node --test test/estate.test.mjs
+      - name: Score every repo
+        env:
+          # A personal token sees private repos too (scored, never named); the default token
+          # sees public repos only.
+          ZAOWIRE_TOKEN: ${{ secrets.ZAOWIRE_TOKEN || github.token }}
+        run: node scripts/estate.mjs
+      - name: Commit
+        run: |
+          git config user.name "zaowire"
+          git config user.email "zaowire@users.noreply.github.com"
+          git add data/estate-latest.json data/estate-history.jsonl
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "estate: $(date -u +%Y-%m-%d)"
+          git push
