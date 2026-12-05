@@ -22,7 +22,25 @@ const ZOMBIE_DAYS = 120;
 const SECRET_PATH = /(^|\/)(\.env(\.[a-z0-9_-]+)?|id_rsa|id_ed25519|[^/]*\.pem|[^/]*\.p12|[^/]*\.keystore|[^/]*\.jks|credentials\.json|service-account[^/]*\.json)$/i;
 // .env.test holds dummy test values: checked 5 Dec 2026 in bettercallzaal/Agent2 and zaloraV1
 // (every value "TEST..." or "your..."), so it is a template, not a secret.
+// The allowance applies to the file's own name only, never to a directory: a real .env under
+// example/ or samples/ must still be flagged.
 const SECRET_OK = /\.(example|sample|template|dist|test)$|example|sample/i;
+export const isSecretPath = (p) => SECRET_PATH.test(p) && !SECRET_OK.test(p.split("/").pop());
+
+/** Paths of a git tree response, and whether GitHub cut the listing short (truncated: true). */
+export function treeInfo(tree) {
+  return { paths: (tree?.tree || []).filter((t) => t.type === "blob").map((t) => t.path), truncated: Boolean(tree?.truncated) };
+}
+
+/** Who the token is. A /user error is recorded as a coverage gap, not swallowed: without it,
+ *  private repos are not listed and would silently drop out of the score. */
+export async function whoAmI(fetchUser) {
+  try {
+    return { me: (await fetchUser())?.login || null, gap: null };
+  } catch (e) {
+    return { me: null, gap: `coverage incomplete: /user failed (${String(e.message).slice(0, 80)}), private repos are not counted` };
+  }
+}
 
 const WEIGHT = { secrets: 30, "stale-pr": 5, zombie: 10, about: 5 };
 
@@ -53,7 +71,7 @@ export function scoreRepo(findings) {
 /** The pure part: findings for one repo from its metadata, tree paths and open PRs. */
 export function checkRepo(repo, treePaths, openPrs, now = Date.now()) {
   const out = [];
-  const secrets = treePaths.filter((p) => SECRET_PATH.test(p) && !SECRET_OK.test(p));
+  const secrets = treePaths.filter(isSecretPath);
   if (secrets.length) out.push({ check: "secrets", detail: secrets.slice(0, 5).join(", "), count: secrets.length });
   const stale = openPrs.filter((p) => now - new Date(p.updated_at).getTime() > STALE_PR_DAYS * DAY);
   if (stale.length) out.push({ check: "stale-pr", detail: stale.slice(0, 5).map((p) => `#${p.number}`).join(", "), count: stale.length });
@@ -64,12 +82,15 @@ export function checkRepo(repo, treePaths, openPrs, now = Date.now()) {
 
 async function main() {
   const repos = [];
+  const gaps = [];
+  // Asked once: the token is the same for every owner.
+  const { me, gap: meGap } = await whoAmI(() => gh("/user", { allowMissing: false }));
+  if (meGap) gaps.push(meGap);
   for (const owner of config.estateOwners) {
     // The token's own account lists its private repos through /user/repos; an org through
     // /orgs/<name>/repos; anyone else's account shows public repos only.
     // In GitHub Actions the default token is not a user, so /user is refused; then only public
     // repos are listed (set ZAOWIRE_TOKEN, a personal token, to count private ones too).
-    const me = await gh("/user").then((u) => u?.login, () => null);
     let list;
     if (me && me.toLowerCase() === owner.toLowerCase()) list = await ghPaged(`/user/repos?affiliation=owner&sort=pushed`);
     else list = (await gh(`/orgs/${owner}`)) ? await ghPaged(`/orgs/${owner}/repos?type=all&sort=pushed`) : await ghPaged(`/users/${owner}/repos?type=owner&sort=pushed`);
@@ -82,7 +103,9 @@ async function main() {
       if (/409/.test(e.message)) return { tree: [], empty: true };
       throw e;
     });
-    const paths = (tree?.tree || []).filter((t) => t.type === "blob").map((t) => t.path);
+    const { paths, truncated } = treeInfo(tree);
+    // Private repos are never named in the public output, so the gap names them only as "a private repo".
+    if (truncated) gaps.push(`coverage incomplete: file tree of ${r.private ? "a private repo" : r.full_name} was truncated by GitHub, secret scan may miss files`);
     const prs = (await gh(`/repos/${r.full_name}/pulls?state=open&per_page=100`)) || [];
     const findings = checkRepo(r, paths, prs);
     if (tree?.empty) findings.push({ check: "zombie", detail: "empty repo, nothing was ever pushed", means: "This repo was created but nothing was ever pushed to it.", fix: "Push its first code, or ask Zaal to delete or archive it." });
@@ -98,7 +121,7 @@ async function main() {
     score: priv.length ? Math.round(priv.reduce((n, r) => n + r.score, 0) / priv.length) : 100,
     findings: priv.reduce((c, r) => { for (const f of r.findings) c[f.check] = (c[f.check] || 0) + 1; return c; }, {}),
   };
-  const latest = { date: today(), estateScore, repos: rows.length, private: privateSummary, rows: pub };
+  const latest = { date: today(), estateScore, repos: rows.length, private: privateSummary, coverage: { complete: gaps.length === 0, gaps }, rows: pub };
   fs.writeFileSync(path.join(DATA, "estate-latest.json"), JSON.stringify(latest, null, 1) + "\n");
   // The trend: one line per repo per run, so the history is in git.
   const lines = [
@@ -108,6 +131,7 @@ async function main() {
   ].join("\n");
   fs.appendFileSync(path.join(DATA, "estate-history.jsonl"), lines + "\n");
   console.log(`estate ${estateScore}/100 over ${rows.length} repos`);
+  for (const g of gaps) console.log(g);
   console.log(`private: ${priv.length} repos, score ${privateSummary.score}, not named in the output`);
   for (const r of pub.slice(0, 15)) console.log(`${String(r.score).padStart(3)}  ${r.repo}  ${r.findings.map((f) => f.check + (f.count > 1 ? "x" + f.count : "")).join(", ")}`);
 }

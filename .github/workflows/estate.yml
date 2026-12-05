@@ -4,6 +4,12 @@ name: estate
 # records, never changes another repo. Writes data/estate-latest.json and appends the trend to
 # data/estate-history.jsonl.
 on:
+  # Pull requests run only the tests job: no secrets, read-only token, no scan, no commit.
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "test/**"
+      - ".github/workflows/estate.yml"
   schedule:
     - cron: "41 7 * * 1"
   workflow_dispatch:
@@ -16,7 +22,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test
   estate:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
