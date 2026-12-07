@@ -1,14 +1,17 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-07",
  "estateScore": 98,
- "repos": 156,
+ "repos": 122,
  "private": {
-  "repos": 34,
-  "score": 99,
-  "findings": {
-   "stale-pr": 2,
-   "about": 4
-  }
+  "repos": 0,
+  "score": 100,
+  "findings": {}
+ },
+ "coverage": {
+  "complete": false,
+  "gaps": [
+   "coverage incomplete: /user failed (/user: gave up after retries), private repos are not counted"
+  ]
  },
  "rows": [
   {
@@ -52,26 +55,6 @@
    ]
   },
   {
-   "repo": "ZAODEVZ/theZAOZone",
-   "url": "https://github.com/ZAODEVZ/theZAOZone",
-   "private": false,
-   "score": 85,
-   "findings": [
-    {
-     "check": "zombie",
-     "detail": "last push 2026-07-14",
-     "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
-    },
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
    "repo": "ZAODEVZ/WWA-Onboarding-app",
    "url": "https://github.com/ZAODEVZ/WWA-Onboarding-app",
    "private": false,
@@ -92,26 +75,6 @@
    ]
   },
   {
-   "repo": "ZAODEVZ/zaonexus-iman-ui",
-   "url": "https://github.com/ZAODEVZ/zaonexus-iman-ui",
-   "private": false,
-   "score": 85,
-   "findings": [
-    {
-     "check": "zombie",
-     "detail": "last push 2026-07-03",
-     "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
-    },
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
    "repo": "ZAODEVZ/ZAOpoker",
    "url": "https://github.com/ZAODEVZ/ZAOpoker",
    "private": false,
@@ -120,26 +83,6 @@
     {
      "check": "zombie",
      "detail": "last push 2026-07-08",
-     "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
-    },
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/zlank-iman-version",
-   "url": "https://github.com/ZAODEVZ/zlank-iman-version",
-   "private": false,
-   "score": 85,
-   "findings": [
-    {
-     "check": "zombie",
-     "detail": "last push 2026-07-10",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
     },
@@ -278,6 +221,20 @@
    ]
   },
   {
+   "repo": "ZAODEVZ/theZAOZone",
+   "url": "https://github.com/ZAODEVZ/theZAOZone",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-07-14",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+    }
+   ]
+  },
+  {
    "repo": "ZAODEVZ/zao-insta",
    "url": "https://github.com/ZAODEVZ/zao-insta",
    "private": false,
@@ -288,6 +245,34 @@
      "detail": "empty repo, nothing was ever pushed",
      "means": "This repo was created but nothing was ever pushed to it.",
      "fix": "Push its first code, or ask Zaal to delete or archive it."
+    }
+   ]
+  },
+  {
+   "repo": "ZAODEVZ/zaonexus-iman-ui",
+   "url": "https://github.com/ZAODEVZ/zaonexus-iman-ui",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-07-03",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+    }
+   ]
+  },
+  {
+   "repo": "ZAODEVZ/zlank-iman-version",
+   "url": "https://github.com/ZAODEVZ/zlank-iman-version",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-07-10",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
     }
    ]
   },
@@ -448,76 +433,6 @@
   {
    "repo": "bettercallzaal/zaoprojects",
    "url": "https://github.com/bettercallzaal/zaoprojects",
-   "private": false,
-   "score": 95,
-   "findings": [
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/thezao.com-iman-ui",
-   "url": "https://github.com/ZAODEVZ/thezao.com-iman-ui",
-   "private": false,
-   "score": 95,
-   "findings": [
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/TheZAODEVZapp",
-   "url": "https://github.com/ZAODEVZ/TheZAODEVZapp",
-   "private": false,
-   "score": 95,
-   "findings": [
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/zao-hats",
-   "url": "https://github.com/ZAODEVZ/zao-hats",
-   "private": false,
-   "score": 95,
-   "findings": [
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/ZAOmemberz",
-   "url": "https://github.com/ZAODEVZ/ZAOmemberz",
-   "private": false,
-   "score": 95,
-   "findings": [
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/ZAOstock",
-   "url": "https://github.com/ZAODEVZ/ZAOstock",
    "private": false,
    "score": 95,
    "findings": [
@@ -1020,6 +935,20 @@
    "findings": []
   },
   {
+   "repo": "ZAODEVZ/thezao.com-iman-ui",
+   "url": "https://github.com/ZAODEVZ/thezao.com-iman-ui",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
+   "repo": "ZAODEVZ/TheZAODEVZapp",
+   "url": "https://github.com/ZAODEVZ/TheZAODEVZapp",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
    "repo": "ZAODEVZ/wavewarz-africa",
    "url": "https://github.com/ZAODEVZ/wavewarz-africa",
    "private": false,
@@ -1043,6 +972,13 @@
   {
    "repo": "ZAODEVZ/zao-harness",
    "url": "https://github.com/ZAODEVZ/zao-harness",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
+   "repo": "ZAODEVZ/zao-hats",
+   "url": "https://github.com/ZAODEVZ/zao-hats",
    "private": false,
    "score": 100,
    "findings": []
@@ -1104,6 +1040,13 @@
    "findings": []
   },
   {
+   "repo": "ZAODEVZ/ZAOmemberz",
+   "url": "https://github.com/ZAODEVZ/ZAOmemberz",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
    "repo": "ZAODEVZ/zaoonparagraph",
    "url": "https://github.com/ZAODEVZ/zaoonparagraph",
    "private": false,
@@ -1120,6 +1063,13 @@
   {
    "repo": "ZAODEVZ/ZAOsribeBOT",
    "url": "https://github.com/ZAODEVZ/ZAOsribeBOT",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
+   "repo": "ZAODEVZ/ZAOstock",
+   "url": "https://github.com/ZAODEVZ/ZAOstock",
    "private": false,
    "score": 100,
    "findings": []
