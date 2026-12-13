@@ -55,7 +55,7 @@ export const EXPLAIN = {
   },
   zombie: {
     means: "Nobody has pushed to this repo in four months or more.",
-    fix: "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough.",
+    fix: "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start.",
   },
   about: {
     means: "The repo has no description, so nobody can tell what it is for at a glance.",
@@ -108,7 +108,7 @@ async function main() {
     if (truncated) gaps.push(`coverage incomplete: file tree of ${r.private ? "a private repo" : r.full_name} was truncated by GitHub, secret scan may miss files`);
     const prs = (await gh(`/repos/${r.full_name}/pulls?state=open&per_page=100`)) || [];
     const findings = checkRepo(r, paths, prs);
-    if (tree?.empty) findings.push({ check: "zombie", detail: "empty repo, nothing was ever pushed", means: "This repo was created but nothing was ever pushed to it.", fix: "Push its first code, or ask Zaal to delete or archive it." });
+    if (tree?.empty) findings.push({ check: "zombie", detail: "empty repo, nothing was ever pushed", means: "This repo was created but nothing was ever pushed to it.", fix: "Push its first code, or ask Zaal whether to delete it. Never archive a past repo." });
     rows.push({ repo: r.full_name, url: r.html_url, private: r.private, score: scoreRepo(findings), findings });
   }
   rows.sort((a, b) => a.score - b.score || a.repo.localeCompare(b.repo));
