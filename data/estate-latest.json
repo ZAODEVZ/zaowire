@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-15",
  "estateScore": 98,
  "repos": 122,
  "private": {
@@ -43,46 +43,6 @@
     {
      "check": "zombie",
      "detail": "last push 2026-07-02",
-     "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
-    },
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/WWA-Onboarding-app",
-   "url": "https://github.com/ZAODEVZ/WWA-Onboarding-app",
-   "private": false,
-   "score": 85,
-   "findings": [
-    {
-     "check": "zombie",
-     "detail": "last push 2026-07-02",
-     "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
-    },
-    {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
-    }
-   ]
-  },
-  {
-   "repo": "ZAODEVZ/ZAOpoker",
-   "url": "https://github.com/ZAODEVZ/ZAOpoker",
-   "private": false,
-   "score": 85,
-   "findings": [
-    {
-     "check": "zombie",
-     "detail": "last push 2026-07-08",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
     },
@@ -235,6 +195,20 @@
    ]
   },
   {
+   "repo": "ZAODEVZ/WWA-Onboarding-app",
+   "url": "https://github.com/ZAODEVZ/WWA-Onboarding-app",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-07-02",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+    }
+   ]
+  },
+  {
    "repo": "ZAODEVZ/zao-insta",
    "url": "https://github.com/ZAODEVZ/zao-insta",
    "private": false,
@@ -257,6 +231,20 @@
     {
      "check": "zombie",
      "detail": "last push 2026-07-03",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+    }
+   ]
+  },
+  {
+   "repo": "ZAODEVZ/ZAOpoker",
+   "url": "https://github.com/ZAODEVZ/ZAOpoker",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-07-08",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
     }
@@ -441,6 +429,21 @@
      "detail": "no description",
      "means": "The repo has no description, so nobody can tell what it is for at a glance.",
      "fix": "Add a one-line description on the repo page (the gear next to About)."
+    }
+   ]
+  },
+  {
+   "repo": "ZAODEVZ/ZAOfractal",
+   "url": "https://github.com/ZAODEVZ/ZAOfractal",
+   "private": false,
+   "score": 95,
+   "findings": [
+    {
+     "check": "stale-pr",
+     "detail": "#77",
+     "count": 1,
+     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
+     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
     }
    ]
   },
@@ -1028,13 +1031,6 @@
   {
    "repo": "ZAODEVZ/ZAODEVZ",
    "url": "https://github.com/ZAODEVZ/ZAODEVZ",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "ZAODEVZ/ZAOfractal",
-   "url": "https://github.com/ZAODEVZ/ZAOfractal",
    "private": false,
    "score": 100,
    "findings": []
