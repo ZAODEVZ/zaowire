@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-21",
  "estateScore": 98,
- "repos": 122,
+ "repos": 123,
  "private": {
   "repos": 0,
   "score": 100,
@@ -24,7 +24,7 @@
      "check": "zombie",
      "detail": "last push 2026-05-14",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     },
     {
      "check": "about",
@@ -44,7 +44,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-02",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     },
     {
      "check": "about",
@@ -64,7 +64,7 @@
      "check": "zombie",
      "detail": "last push 2025-01-15",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -78,7 +78,7 @@
      "check": "zombie",
      "detail": "last push 2026-04-13",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -92,7 +92,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-04",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -106,7 +106,7 @@
      "check": "zombie",
      "detail": "last push 2026-05-03",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -120,7 +120,7 @@
      "check": "zombie",
      "detail": "last push 2025-08-26",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -134,7 +134,22 @@
      "check": "zombie",
      "detail": "last push 2026-05-19",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/sparkz",
+   "url": "https://github.com/bettercallzaal/sparkz",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "stale-pr",
+     "detail": "#497, #494",
+     "count": 2,
+     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
+     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
     }
    ]
   },
@@ -148,7 +163,21 @@
      "check": "zombie",
      "detail": "last push 2025-10-05",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zabalnewsletterbuilder",
+   "url": "https://github.com/bettercallzaal/zabalnewsletterbuilder",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-20",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -162,7 +191,21 @@
      "check": "zombie",
      "detail": "last push 2025-03-20",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zao-claude-kit",
+   "url": "https://github.com/bettercallzaal/zao-claude-kit",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-22",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -176,7 +219,7 @@
      "check": "zombie",
      "detail": "last push 2026-02-27",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -190,7 +233,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-14",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -204,7 +247,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-02",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -218,7 +261,7 @@
      "check": "zombie",
      "detail": "empty repo, nothing was ever pushed",
      "means": "This repo was created but nothing was ever pushed to it.",
-     "fix": "Push its first code, or ask Zaal to delete or archive it."
+     "fix": "Push its first code, or ask Zaal whether to delete it. Never archive a past repo."
     }
    ]
   },
@@ -232,7 +275,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-03",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -246,7 +289,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-08",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -260,7 +303,7 @@
      "check": "zombie",
      "detail": "last push 2026-07-10",
      "means": "Nobody has pushed to this repo in four months or more.",
-     "fix": "If it is done or dead, ask Zaal to archive it on GitHub (Settings, Archive). If it is alive, a one-line README note on its status is enough."
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -630,13 +673,6 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/sparkz",
-   "url": "https://github.com/bettercallzaal/sparkz",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/wavewarzapp",
    "url": "https://github.com/bettercallzaal/wavewarzapp",
    "private": false,
@@ -693,13 +729,6 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/zabalnewsletterbuilder",
-   "url": "https://github.com/bettercallzaal/zabalnewsletterbuilder",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/zabalsnap1",
    "url": "https://github.com/bettercallzaal/zabalsnap1",
    "private": false,
@@ -723,13 +752,6 @@
   {
    "repo": "bettercallzaal/zao-app",
    "url": "https://github.com/bettercallzaal/zao-app",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zao-claude-kit",
-   "url": "https://github.com/bettercallzaal/zao-claude-kit",
    "private": false,
    "score": 100,
    "findings": []
@@ -989,6 +1011,13 @@
   {
    "repo": "ZAODEVZ/zao-media-studio",
    "url": "https://github.com/ZAODEVZ/zao-media-studio",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
+   "repo": "ZAODEVZ/zao-research-library",
+   "url": "https://github.com/ZAODEVZ/zao-research-library",
    "private": false,
    "score": 100,
    "findings": []
