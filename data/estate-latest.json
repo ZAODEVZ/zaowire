@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21",
- "estateScore": 98,
- "repos": 123,
+ "date": "2026-12-28",
+ "estateScore": 96,
+ "repos": 124,
  "private": {
   "repos": 0,
   "score": 100,
@@ -15,14 +15,54 @@
  },
  "rows": [
   {
-   "repo": "bettercallzaal/imanprojects",
-   "url": "https://github.com/bettercallzaal/imanprojects",
+   "repo": "bettercallzaal/bettercallzaal-strategies",
+   "url": "https://github.com/bettercallzaal/bettercallzaal-strategies",
    "private": false,
    "score": 85,
    "findings": [
     {
      "check": "zombie",
-     "detail": "last push 2026-05-14",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    },
+    {
+     "check": "about",
+     "detail": "no description",
+     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
+     "fix": "Add a one-line description on the repo page (the gear next to About)."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/textsplitter",
+   "url": "https://github.com/bettercallzaal/textsplitter",
+   "private": false,
+   "score": 85,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    },
+    {
+     "check": "about",
+     "detail": "no description",
+     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
+     "fix": "Add a one-line description on the repo page (the gear next to About)."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/uvrintrobot",
+   "url": "https://github.com/bettercallzaal/uvrintrobot",
+   "private": false,
+   "score": 85,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     },
@@ -83,6 +123,34 @@
    ]
   },
   {
+   "repo": "bettercallzaal/CustomPDFCreator",
+   "url": "https://github.com/bettercallzaal/CustomPDFCreator",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/duodo-snap",
+   "url": "https://github.com/bettercallzaal/duodo-snap",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
    "repo": "bettercallzaal/expo-testflight-playbook",
    "url": "https://github.com/bettercallzaal/expo-testflight-playbook",
    "private": false,
@@ -125,6 +193,62 @@
    ]
   },
   {
+   "repo": "bettercallzaal/ltaesnap",
+   "url": "https://github.com/bettercallzaal/ltaesnap",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/mixer",
+   "url": "https://github.com/bettercallzaal/mixer",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/nouns-snap",
+   "url": "https://github.com/bettercallzaal/nouns-snap",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/raycast",
+   "url": "https://github.com/bettercallzaal/raycast",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
    "repo": "bettercallzaal/riverside-group-demo",
    "url": "https://github.com/bettercallzaal/riverside-group-demo",
    "private": false,
@@ -139,17 +263,16 @@
    ]
   },
   {
-   "repo": "bettercallzaal/sparkz",
-   "url": "https://github.com/bettercallzaal/sparkz",
+   "repo": "bettercallzaal/spacetovideo",
+   "url": "https://github.com/bettercallzaal/spacetovideo",
    "private": false,
    "score": 90,
    "findings": [
     {
-     "check": "stale-pr",
-     "detail": "#497, #494",
-     "count": 2,
-     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
-     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -168,14 +291,70 @@
    ]
   },
   {
-   "repo": "bettercallzaal/zabalnewsletterbuilder",
-   "url": "https://github.com/bettercallzaal/zabalnewsletterbuilder",
+   "repo": "bettercallzaal/wavewarzapp",
+   "url": "https://github.com/bettercallzaal/wavewarzapp",
    "private": false,
    "score": 90,
    "findings": [
     {
      "check": "zombie",
-     "detail": "last push 2026-08-20",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/wwbase",
+   "url": "https://github.com/bettercallzaal/wwbase",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zabalsnap1",
+   "url": "https://github.com/bettercallzaal/zabalsnap1",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zabalsocials",
+   "url": "https://github.com/bettercallzaal/zabalsocials",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zai-archive",
+   "url": "https://github.com/bettercallzaal/zai-archive",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
@@ -204,6 +383,104 @@
     {
      "check": "zombie",
      "detail": "last push 2026-08-22",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zao-fractal-bot-archive",
+   "url": "https://github.com/bettercallzaal/zao-fractal-bot-archive",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/ZAO-Leaderboard",
+   "url": "https://github.com/bettercallzaal/ZAO-Leaderboard",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zao-social",
+   "url": "https://github.com/bettercallzaal/zao-social",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/ZAOFlights",
+   "url": "https://github.com/bettercallzaal/ZAOFlights",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zaomusicbot",
+   "url": "https://github.com/bettercallzaal/zaomusicbot",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zaoscribe",
+   "url": "https://github.com/bettercallzaal/zaoscribe",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
+    }
+   ]
+  },
+  {
+   "repo": "bettercallzaal/zlank-snap-template",
+   "url": "https://github.com/bettercallzaal/zlank-snap-template",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
      "means": "Nobody has pushed to this repo in four months or more.",
      "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
@@ -262,6 +539,20 @@
      "detail": "empty repo, nothing was ever pushed",
      "means": "This repo was created but nothing was ever pushed to it.",
      "fix": "Push its first code, or ask Zaal whether to delete it. Never archive a past repo."
+    }
+   ]
+  },
+  {
+   "repo": "ZAODEVZ/ZAOmemberz",
+   "url": "https://github.com/ZAODEVZ/ZAOmemberz",
+   "private": false,
+   "score": 90,
+   "findings": [
+    {
+     "check": "zombie",
+     "detail": "last push 2026-08-25",
+     "means": "Nobody has pushed to this repo in four months or more.",
+     "fix": "Never archive it (Zaal's law: his past repos keep their history). Give it a revive review: what it is, what is reusable, how it could become something we use. A one-line README note on its status is enough to start."
     }
    ]
   },
@@ -350,16 +641,17 @@
    ]
   },
   {
-   "repo": "bettercallzaal/bettercallzaal-strategies",
-   "url": "https://github.com/bettercallzaal/bettercallzaal-strategies",
+   "repo": "bettercallzaal/bettercallzaalwebsite",
+   "url": "https://github.com/bettercallzaal/bettercallzaalwebsite",
    "private": false,
    "score": 95,
    "findings": [
     {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
+     "check": "stale-pr",
+     "detail": "#67",
+     "count": 1,
+     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
+     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
     }
    ]
   },
@@ -378,8 +670,8 @@
    ]
   },
   {
-   "repo": "bettercallzaal/textsplitter",
-   "url": "https://github.com/bettercallzaal/textsplitter",
+   "repo": "bettercallzaal/imanprojects",
+   "url": "https://github.com/bettercallzaal/imanprojects",
    "private": false,
    "score": 95,
    "findings": [
@@ -392,16 +684,17 @@
    ]
   },
   {
-   "repo": "bettercallzaal/uvrintrobot",
-   "url": "https://github.com/bettercallzaal/uvrintrobot",
+   "repo": "bettercallzaal/sparkz",
+   "url": "https://github.com/bettercallzaal/sparkz",
    "private": false,
    "score": 95,
    "findings": [
     {
-     "check": "about",
-     "detail": "no description",
-     "means": "The repo has no description, so nobody can tell what it is for at a glance.",
-     "fix": "Add a one-line description on the repo page (the gear next to About)."
+     "check": "stale-pr",
+     "detail": "#494",
+     "count": 1,
+     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
+     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
     }
    ]
   },
@@ -462,6 +755,21 @@
    ]
   },
   {
+   "repo": "bettercallzaal/ZAOOS",
+   "url": "https://github.com/bettercallzaal/ZAOOS",
+   "private": false,
+   "score": 95,
+   "findings": [
+    {
+     "check": "stale-pr",
+     "detail": "#4369",
+     "count": 1,
+     "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
+     "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
+    }
+   ]
+  },
+  {
    "repo": "bettercallzaal/zaoprojects",
    "url": "https://github.com/bettercallzaal/zaoprojects",
    "private": false,
@@ -476,14 +784,14 @@
    ]
   },
   {
-   "repo": "ZAODEVZ/ZAOfractal",
-   "url": "https://github.com/ZAODEVZ/ZAOfractal",
+   "repo": "bettercallzaal/zoostr",
+   "url": "https://github.com/bettercallzaal/zoostr",
    "private": false,
    "score": 95,
    "findings": [
     {
      "check": "stale-pr",
-     "detail": "#77",
+     "detail": "#278",
      "count": 1,
      "means": "A pull request has sat for two weeks or more with nothing happening, so the work in it is going stale.",
      "fix": "Merge it, close it with a one-line reason, or comment what it is waiting on."
@@ -519,15 +827,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/bettercallzaalwebsite",
-   "url": "https://github.com/bettercallzaal/bettercallzaalwebsite",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/cannon-jones",
-   "url": "https://github.com/bettercallzaal/cannon-jones",
+   "repo": "bettercallzaal/cannon-zaal",
+   "url": "https://github.com/bettercallzaal/cannon-zaal",
    "private": false,
    "score": 100,
    "findings": []
@@ -540,22 +841,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/CustomPDFCreator",
-   "url": "https://github.com/bettercallzaal/CustomPDFCreator",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/DJ-ZAO",
    "url": "https://github.com/bettercallzaal/DJ-ZAO",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/duodo-snap",
-   "url": "https://github.com/bettercallzaal/duodo-snap",
    "private": false,
    "score": 100,
    "findings": []
@@ -596,29 +883,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/ltaesnap",
-   "url": "https://github.com/bettercallzaal/ltaesnap",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/mixer",
-   "url": "https://github.com/bettercallzaal/mixer",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/new-wave-order",
    "url": "https://github.com/bettercallzaal/new-wave-order",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/nouns-snap",
-   "url": "https://github.com/bettercallzaal/nouns-snap",
    "private": false,
    "score": 100,
    "findings": []
@@ -645,13 +911,6 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/raycast",
-   "url": "https://github.com/bettercallzaal/raycast",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/RESUMEV1",
    "url": "https://github.com/bettercallzaal/RESUMEV1",
    "private": false,
@@ -661,27 +920,6 @@
   {
    "repo": "bettercallzaal/SidebySidev2",
    "url": "https://github.com/bettercallzaal/SidebySidev2",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/spacetovideo",
-   "url": "https://github.com/bettercallzaal/spacetovideo",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/wavewarzapp",
-   "url": "https://github.com/bettercallzaal/wavewarzapp",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/wwbase",
-   "url": "https://github.com/bettercallzaal/wwbase",
    "private": false,
    "score": 100,
    "findings": []
@@ -729,22 +967,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/zabalsnap1",
-   "url": "https://github.com/bettercallzaal/zabalsnap1",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zabalsocials",
-   "url": "https://github.com/bettercallzaal/zabalsocials",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zai-archive",
-   "url": "https://github.com/bettercallzaal/zai-archive",
+   "repo": "bettercallzaal/zabalnewsletterbuilder",
+   "url": "https://github.com/bettercallzaal/zabalnewsletterbuilder",
    "private": false,
    "score": 100,
    "findings": []
@@ -778,20 +1002,6 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/zao-fractal-bot-archive",
-   "url": "https://github.com/bettercallzaal/zao-fractal-bot-archive",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/ZAO-Leaderboard",
-   "url": "https://github.com/bettercallzaal/ZAO-Leaderboard",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/zao-media",
    "url": "https://github.com/bettercallzaal/zao-media",
    "private": false,
@@ -813,29 +1023,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/zao-social",
-   "url": "https://github.com/bettercallzaal/zao-social",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/zao-website",
    "url": "https://github.com/bettercallzaal/zao-website",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/ZAOFlights",
-   "url": "https://github.com/bettercallzaal/ZAOFlights",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zaomusicbot",
-   "url": "https://github.com/bettercallzaal/zaomusicbot",
    "private": false,
    "score": 100,
    "findings": []
@@ -855,22 +1044,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/ZAOOS",
-   "url": "https://github.com/bettercallzaal/ZAOOS",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/ZAOpaperzBOT",
    "url": "https://github.com/bettercallzaal/ZAOpaperzBOT",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zaoscribe",
-   "url": "https://github.com/bettercallzaal/zaoscribe",
    "private": false,
    "score": 100,
    "findings": []
@@ -911,22 +1086,8 @@
    "findings": []
   },
   {
-   "repo": "bettercallzaal/zlank-snap-template",
-   "url": "https://github.com/bettercallzaal/zlank-snap-template",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
    "repo": "bettercallzaal/zol",
    "url": "https://github.com/bettercallzaal/zol",
-   "private": false,
-   "score": 100,
-   "findings": []
-  },
-  {
-   "repo": "bettercallzaal/zoostr",
-   "url": "https://github.com/bettercallzaal/zoostr",
    "private": false,
    "score": 100,
    "findings": []
@@ -1065,8 +1226,8 @@
    "findings": []
   },
   {
-   "repo": "ZAODEVZ/ZAOmemberz",
-   "url": "https://github.com/ZAODEVZ/ZAOmemberz",
+   "repo": "ZAODEVZ/ZAOfractal",
+   "url": "https://github.com/ZAODEVZ/ZAOfractal",
    "private": false,
    "score": 100,
    "findings": []
@@ -1102,6 +1263,13 @@
   {
    "repo": "ZAODEVZ/zaowire",
    "url": "https://github.com/ZAODEVZ/zaowire",
+   "private": false,
+   "score": 100,
+   "findings": []
+  },
+  {
+   "repo": "ZAODEVZ/zocial",
+   "url": "https://github.com/ZAODEVZ/zocial",
    "private": false,
    "score": 100,
    "findings": []
