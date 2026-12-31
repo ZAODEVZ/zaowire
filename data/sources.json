@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-29",
+ "collected": "2026-12-31",
  "researchSource": "cached",
  "repos": {
   "vectorize-io/hindsight": {
@@ -18235,6 +18235,18 @@
    "estate": "bettercallzaal",
    "inbox": []
   },
+  "bettercallzaal/zaal-eth": {
+   "full": "bettercallzaal/zaal-eth",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
+  "bettercallzaal/dj-zao": {
+   "full": "bettercallzaal/DJ-ZAO",
+   "docs": [],
+   "estate": "bettercallzaal",
+   "inbox": []
+  },
   "bettercallzaal/zaoonparagraph": {
    "full": "bettercallzaal/zaoonparagraph",
    "docs": [],
@@ -18285,12 +18297,6 @@
   },
   "bettercallzaal/zoostr": {
    "full": "bettercallzaal/zoostr",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/dj-zao": {
-   "full": "bettercallzaal/DJ-ZAO",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18363,12 +18369,6 @@
   },
   "bettercallzaal/zaoprojects": {
    "full": "bettercallzaal/zaoprojects",
-   "docs": [],
-   "estate": "bettercallzaal",
-   "inbox": []
-  },
-  "bettercallzaal/zaal-eth": {
-   "full": "bettercallzaal/zaal-eth",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
