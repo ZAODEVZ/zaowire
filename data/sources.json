@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-31",
+ "collected": "2027-01-01",
  "researchSource": "cached",
  "repos": {
   "vectorize-io/hindsight": {
@@ -18061,6 +18061,12 @@
    "estate": null,
    "inbox": []
   },
+  "zaodevz/zao-hats": {
+   "full": "ZAODEVZ/zao-hats",
+   "docs": [],
+   "estate": "ZAODEVZ",
+   "inbox": []
+  },
   "zaodevz/zao-stats": {
    "full": "ZAODEVZ/zao-stats",
    "docs": [],
@@ -18081,12 +18087,6 @@
   },
   "zaodevz/zaofractal": {
    "full": "ZAODEVZ/ZAOfractal",
-   "docs": [],
-   "estate": "ZAODEVZ",
-   "inbox": []
-  },
-  "zaodevz/zao-hats": {
-   "full": "ZAODEVZ/zao-hats",
    "docs": [],
    "estate": "ZAODEVZ",
    "inbox": []
@@ -18229,14 +18229,14 @@
    "estate": "ZAODEVZ",
    "inbox": []
   },
-  "bettercallzaal/zao-repos": {
-   "full": "bettercallzaal/zao-repos",
+  "bettercallzaal/zaoonparagraph": {
+   "full": "bettercallzaal/zaoonparagraph",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
   },
-  "bettercallzaal/zaal-eth": {
-   "full": "bettercallzaal/zaal-eth",
+  "bettercallzaal/zao-repos": {
+   "full": "bettercallzaal/zao-repos",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
@@ -18247,8 +18247,8 @@
    "estate": "bettercallzaal",
    "inbox": []
   },
-  "bettercallzaal/zaoonparagraph": {
-   "full": "bettercallzaal/zaoonparagraph",
+  "bettercallzaal/zaal-eth": {
+   "full": "bettercallzaal/zaal-eth",
    "docs": [],
    "estate": "bettercallzaal",
    "inbox": []
